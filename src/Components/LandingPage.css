@@ -1,0 +1,261 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.landing-page {
+  min-height: 100vh;
+  width: 100%;
+  background:
+    radial-gradient(circle at 10% 20%, #3b0764 0%, transparent 35%),
+    radial-gradient(circle at 90% 80%, #172554 0%, transparent 35%),
+    #050510;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 1150px;
+}
+
+/* Toggle */
+
+.btnbox {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 45px;
+  gap: 5px;
+  padding: 7px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #8b5cf6;
+  border-radius: 50px;
+  background: rgba(15, 10, 40, 0.8);
+  box-shadow: 0 0 25px #7c3aed55;
+}
+
+.btnbox button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 50px;
+  background: transparent;
+  color: #c4b5fd;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.btnbox button.active {
+  color: white;
+  background: linear-gradient(90deg, #a855f7, #2563eb);
+  box-shadow: 0 0 20px #9333ea;
+}
+
+/* Main Card */
+
+.container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  min-height: 550px;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid #8b5cf6;
+  background: rgba(10, 10, 30, 0.85);
+  box-shadow:
+    0 0 25px #9333ea55,
+    0 0 60px #2563eb33;
+}
+
+/* Welcome Section */
+
+.welcome-box {
+  background: linear-gradient(
+    145deg,
+    #250052,
+    #100b30,
+    #090d28
+  );
+  padding: 55px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-right: 1px solid #7c3aed55;
+}
+
+.welcome-box h1 {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.welcome-box h1 span {
+  color: #a855f7;
+}
+
+.tagline {
+  color: #c4b5fd;
+  letter-spacing: 5px;
+  margin-top: 10px;
+}
+
+.welcome-text {
+  margin-top: 65px;
+}
+
+.welcome-text h2 {
+  font-size: 28px;
+  color: #e9d5ff;
+  margin-bottom: 12px;
+}
+
+.welcome-text p {
+  color: #aaa5c5;
+  font-size: 16px;
+}
+
+.shopping-icon {
+  font-size: 110px;
+  margin-top: 50px;
+  filter: drop-shadow(0 0 20px #a855f7);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Form Section */
+
+.formbox {
+  padding: 65px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.formbox h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.formbox h1 span {
+  color: #a855f7;
+}
+
+.formbox > p {
+  color: #aaa5c5;
+  margin-bottom: 40px;
+}
+
+.formbox form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.formbox input {
+  width: 100%;
+  padding: 19px;
+  border: 1px solid #7650d8;
+  border-radius: 14px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.formbox input::placeholder {
+  color: #8b8ba9;
+}
+
+.formbox input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 18px #2563eb55;
+}
+
+/* Submit Button */
+
+.formbox form button {
+  padding: 19px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(
+    90deg,
+    #a855f7,
+    #6d28d9,
+    #2563eb,
+    #06b6d4
+  );
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 5px 25px #7c3aed66;
+}
+
+.formbox form button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #2563eb88;
+}
+
+/* Footer */
+
+.footer-text {
+  text-align: center;
+  color: #c084fc;
+  letter-spacing: 5px;
+  margin-top: 35px;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-box {
+    padding: 35px 20px;
+  }
+
+  .welcome-text {
+    margin-top: 30px;
+  }
+
+  .shopping-icon {
+    font-size: 65px;
+    margin-top: 20px;
+  }
+
+  .formbox {
+    padding: 40px 25px;
+  }
+
+  .formbox h1 {
+    font-size: 27px;
+  }
+
+  .btnbox button {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+}

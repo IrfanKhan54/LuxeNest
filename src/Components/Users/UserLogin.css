@@ -1,0 +1,240 @@
+
+/* Main Background */
+.user-login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #101b32, #263e5c);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Main Card */
+.user-login-card {
+  width: 950px;
+  max-width: 100%;
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+/* Left Section */
+.user-login-left {
+  background: linear-gradient(145deg, #172b45, #365675);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 55px 40px;
+}
+
+.user-login-left h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: #ffffff;
+}
+
+.user-login-left p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #dce6f1;
+  margin-bottom: 30px;
+}
+
+.user-login-left h3 {
+  font-size: 19px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Right Section */
+.user-login-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 45px 55px;
+  background: #ffffff;
+}
+
+.user-login-right h2 {
+  font-size: 32px;
+  color: #172b45;
+  text-align: left;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.user-subtitle {
+  color: #8792a5;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.user-login-right form {
+  width: 100%;
+}
+
+.user-login-right label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+  margin: 16px 0 8px;
+}
+
+.user-login-right input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  border: 1px solid #d7deea;
+  border-radius: 9px;
+  background: #f8faff !important;
+  color: #172b45 !important;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.user-login-right input:focus {
+  border-color: #4776e6;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(71, 118, 230, 0.12);
+}
+
+/* Password */
+.user-password-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 8px;
+}
+
+.user-password-box input {
+  flex: 1;
+  min-width: 0;
+}
+
+.user-password-box button {
+  flex-shrink: 0;
+  height: 42px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 8px;
+  background: #e9efff;
+  color: #3158ad;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.user-password-box button:hover {
+  background: #dce6ff;
+}
+
+/* Login / Register Button */
+.user-login-btn {
+  width: 100%;
+  height: 50px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #8750f7, #087fdc, #08b5c9);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(35, 111, 220, 0.25);
+}
+
+.user-login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Register Text */
+.user-register {
+  text-align: center;
+  color: #8792a5;
+  font-size: 14px;
+  margin-top: 22px;
+}
+
+.user-register span {
+  color: #3158ad;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.user-register span:hover {
+  text-decoration: underline;
+}
+
+/* Back Home */
+.user-back-home {
+  text-align: center;
+  color: #3158ad;
+  font-size: 14px;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.user-back-home:hover {
+  color: #087fdc;
+}
+
+/* Responsive Design */
+@media (max-width: 750px) {
+  .user-login-container {
+    padding: 20px 12px;
+  }
+
+  .user-login-card {
+    grid-template-columns: 1fr;
+    width: 480px;
+  }
+
+  .user-login-left {
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .user-login-left h1 {
+    font-size: 30px;
+  }
+
+  .user-login-right {
+    padding: 30px 25px;
+  }
+
+  .user-login-right h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 400px) {
+  .user-login-right {
+    padding: 25px 18px;
+  }
+}

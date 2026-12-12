@@ -1,0 +1,160 @@
+
+.order-details-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding-bottom: 40px;
+}
+
+.details-header {
+  background: #172554;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details-header button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: white;
+  color: #172554;
+  font-weight: 600;
+}
+
+.details-container {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.details-title {
+  margin-bottom: 25px;
+}
+
+.details-title h1 {
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.details-title p {
+  color: #64748b;
+}
+
+.details-card,
+.details-status {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.details-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details-status span {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.details-card h3,
+.details-card h2 {
+  color: #172554;
+  margin-bottom: 18px;
+}
+
+.details-card p {
+  color: #475569;
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+.details-product {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.details-product img {
+  width: 75px;
+  height: 85px;
+  object-fit: contain;
+}
+
+.details-product-info {
+  flex: 1;
+}
+
+.details-product-info h4 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.details-product-info p {
+  margin: 5px 0;
+}
+
+.details-product > strong {
+  color: #172554;
+}
+
+.details-total p {
+  display: flex;
+  justify-content: space-between;
+}
+
+.details-grand-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 18px;
+  margin-top: 15px;
+}
+
+.details-grand-total h2 {
+  margin: 0;
+  color: #15803d;
+}
+
+.order-details-message {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 20px;
+}
+
+@media (max-width: 650px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details-product {
+    flex-wrap: wrap;
+  }
+
+  .details-header {
+    gap: 15px;
+  }
+
+  .details-status {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}

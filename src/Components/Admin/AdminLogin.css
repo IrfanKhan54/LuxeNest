@@ -1,0 +1,118 @@
+
+.admin-login-page,
+.user-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at 10% 20%, #3b0764, transparent 35%),
+    radial-gradient(circle at 90% 80%, #172554, transparent 35%),
+    #050510;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-login-card,
+.user-login-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 45px 35px;
+  text-align: center;
+  background: rgba(20, 15, 45, 0.9);
+  border: 1px solid #9333ea;
+  border-radius: 25px;
+  box-shadow: 0 0 35px #9333ea55;
+  color: white;
+}
+
+.admin-login-card h1,
+.user-login-card h1 {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.admin-login-card h1 span,
+.user-login-card h1 span {
+  color: #a855f7;
+}
+
+.login-icon {
+  font-size: 65px;
+  margin: 15px 0;
+  filter: drop-shadow(0 0 15px #a855f7);
+}
+
+.admin-login-card h2,
+.user-login-card h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.admin-login-card p,
+.user-login-card p {
+  color: #aaa5c5;
+  margin-bottom: 30px;
+}
+
+.admin-login-card form,
+.user-login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-login-card input,
+.user-login-card input {
+  width: 100%;
+  padding: 16px;
+  background: #111126;
+  border: 1px solid #7650d8;
+  border-radius: 12px;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+.admin-login-card input:focus,
+.user-login-card input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 15px #2563eb55;
+}
+
+.admin-login-card input::placeholder,
+.user-login-card input::placeholder {
+  color: #aaa5c5;
+}
+
+.admin-login-card form button,
+.user-login-card form button {
+  padding: 16px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #a855f7, #2563eb, #06b6d4);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-login-card form button:hover,
+.user-login-card form button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 25px #9333ea77;
+}
+
+.back-btn {
+  margin-top: 25px;
+  background: transparent;
+  border: none;
+  color: #c084fc;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  color: white;
+}
